@@ -36,9 +36,10 @@ html, body, [class*="css"] {
 .stApp {
     background-color: #f5f8f6;
     color: #24352d;
+    }
     
 /* Mengatur warna tulisan pada teks, judul, dan paragraf */
-.stApp,
+{.stApp,
 .stApp p,
 .stApp span,
 .stApp label,
@@ -63,11 +64,12 @@ html, body, [class*="css"] {
     font-weight: 600 !important;
 }
 
-/* Mengatur warna tulisan di dalam kolom input */
+
+/* Mengatur warna angka di dalam kolom input */
 .stNumberInput input,
-.stTextInput input,
-.stSelectbox div[data-baseweb="select"] div {
-    color: #ffffff !important;
+.stTextInput input {
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
 }
 
 /* Mengatur warna, ukuran, dan bentuk tombol hitung */
